@@ -224,3 +224,28 @@ Endereço de carteira é um identificador permanente. Usar a mesma carteira no m
 - **Leveza:** metas numéricas (instalador < 80 MB, aba < 80 MB extra), abas inativas descarregadas, zero telemetria/serviços em fundo, testado em máquina modesta.
 - **Web3:** carteira no cofre isolado, EIP-1193/EIP-6963, assinatura só com confirmação visual, IPFS/ENS, RPC escolhido pelo usuário, aviso honesto do conflito com anonimato.
 - **Compromisso:** atualização assinada e rápida para sempre — é isso que mantém o navegador seguro de verdade.
+
+---
+
+## 11. Módulo de IA — navegação com inteligência artificial (adicionado em 22/12/2026)
+
+Pergunta do Izaias: "o nosso projeto é compatível com navegação de inteligência artificial?" Resposta: **sim, por desenho** — a arquitetura de processos isolados já prevê a IA como mais um processo separado, sem acesso ao cofre, às senhas ou às outras abas.
+
+### O que a IA faz no Marden
+- **Assistente de leitura:** resumir, explicar, traduzir e responder sobre a aba aberta.
+- **Agente navegador:** o usuário pede um objetivo ("compare estes produtos", "ache o voo mais barato") e o agente abre abas, lê e traz o resultado.
+- **Automação segura:** formulários repetitivos, acompanhamento de preços, organização de favoritos/histórico por assunto.
+
+### Regras de segurança (inegociáveis)
+1. **Processo isolado:** a IA enxerga só a página liberada pelo usuário; nunca senhas, chaves da carteira Web3 ou outras abas.
+2. **Confirmação visual:** qualquer ação com dinheiro, login, envio de dados ou assinatura passa pela tela de confirmação da casca — a IA pede, o usuário aprova.
+3. **Local primeiro:** modelo pequeno no próprio aparelho (1,5–3B em máquina modesta); nada sai do computador.
+4. **Nuvem só com clique explícito,** mostrando o que será enviado; **bloqueada no modo Tor** por padrão (IA na nuvem briga com anonimato).
+5. **Sem treino com dados do usuário:** navegação nunca vira dado de treinamento.
+6. **Registro auditável:** tudo que o agente fez fica num histórico local que o usuário pode ver e apagar.
+
+### Integração com o Escritório Modular
+O Marden pode ser a "mão" navegadora dos agentes especialistas do Escritório Modular (marketing/vendas primeiro), sempre com permissão por tarefa e registro das ações.
+
+### Roteiro
+- **Fase 5 — IA:** assistente de leitura local → agente navegador com confirmações → integração MCP com agentes externos autorizados pelo usuário.
