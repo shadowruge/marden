@@ -1,5 +1,7 @@
 # Marden
 
+<p align="center"><img src="assets/marden-logo.png" alt="Logo do Marden" width="160"></p>
+
 Navegador seguro como o Tor Browser, leve, rápido e compatível com Web3.
 Casca em **Rust**, motor trocável (Gecko ESR endurecido → Servo no futuro),
 processos isolados (aba / rede / cofre / Web3), zero telemetria.
